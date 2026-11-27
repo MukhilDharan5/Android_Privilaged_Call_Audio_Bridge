@@ -715,3 +715,7 @@ This is an **Advanced** capability because it exposes live communication audio, 
 ## Current decision
 
 **Proceed to a minimal read-only shell capability helper, then a consent-based live downlink/uplink probe.** Do not yet wire an experimental stream into Unity Phone's production call routing. Static M35 checks are encouraging, but only a real call can establish working extraction, injection, local muting and reliable restoration. Once those pass, reuse Unity's existing encrypted network/audio infrastructure and keep Unity Phone as call owner, Unity Messages as SMS owner, and Bluetooth HFP as fallback.
+
+## Relationship to other Unity projects
+
+This repository documents a proposed integration with [Unity Android](https://github.com/MukhilDharan5/Unity_Android), [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux), and [Unity Phone](https://github.com/MukhilDharan5/Unity_Phone). [Unity Messages](https://github.com/MukhilDharan5/Unity_Messages) remains a separate SMS application. [Unity Xperimental](https://github.com/MukhilDharan5/Unity_Xperimental) indexes exploratory work, while the [Unity hub](https://github.com/MukhilDharan5/Unity) lists the platform repositories. The proposed live call-audio path is not verified.
